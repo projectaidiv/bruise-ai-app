@@ -25,8 +25,7 @@
 ### 1) التدريب على Google Colab
 1. ارفع `training/train_bruise_colab.ipynb` على https://colab.research.google.com
 2. **Runtime ← Change runtime type ← T4 GPU ← Save**، وبعدين **Run all**.
-3. اسمح بربط Drive، وسجّل دخول Kaggle لو طلب منك (Settings ← API ← Create New Token).
-   - لو الخلية قالت إن الداتاسيت مش موجود: دوّر على Kaggle بـ *wound classification*، وافتح الداتاسيت اللي فيه فولدرات `Bruises` و `Abrasions` و `Burns` و `Cut` و `Laceration` و `Normal`، وانسخ الـ slug بتاعه (`اسم-المستخدم/اسم-الداتاسيت`) في متغير `DATASET_SLUG`.
+3. اسمح بربط Drive، وسجّل دخول Kaggle لو طلب منك (Settings ← API ← Create New Token). الداتا (`ibrahimfateen/wound-classification`) بتتحمل تلقائيًا، متحتاجش تعمل حاجة فيها.
 4. استنى (حوالي 15 إلى 30 دقيقة). هينزل `bruise_results.zip`.
 
 ### 2) تجهيز المشروع
