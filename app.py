@@ -28,7 +28,8 @@ CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
 html, body, .stApp, .stMarkdown, button, label, p, li, h1, h2, h3, h4, input, textarea { font-family: 'Tajawal', sans-serif !important; }
 #MainMenu, footer, header [data-testid="stToolbar"] { visibility: hidden; }
-.block-container { max-width: 1100px; padding-top: 1rem; padding-bottom: 3rem; }
+.block-container { max-width: 1100px; padding-top: 4.2rem; padding-bottom: 3rem; }
+header[data-testid="stHeader"] { background: transparent; }
 __RTL__
 .hero { display:flex; align-items:center; gap:1.1rem; color:#fff; border-radius:22px; padding:1.5rem 1.8rem; margin:.2rem 0 .8rem;
         background: linear-gradient(120deg,#12263A 0%,#1F3D5C 62%,#E85D4A 150%); }
@@ -63,6 +64,7 @@ __RTL__
 .step { display:flex; gap:.85rem; align-items:flex-start; margin-bottom:.75rem; }
 .step .n { width:34px; height:34px; border-radius:50%; background:#E85D4A; color:#fff; font-weight:800;
            display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.step > div:last-child { flex:1; text-align:start; }
 .step b { display:block; color:#12263A; }
 .step span { opacity:.75; font-size:.93rem; }
 .timeline { display:flex; border-radius:14px; overflow:hidden; margin:.4rem 0 .5rem; }
