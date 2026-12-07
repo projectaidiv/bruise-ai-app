@@ -116,3 +116,34 @@ TEXTS = {
         ],
     },
 }
+
+
+# ---------------- نصوص التصميم الجديد ----------------
+TEXTS["ar"].update({
+    "hero_title": "كاشف الكدمات والإصابات",
+    "hero_sub": "صوّر الإصابة أو ارفع صورتها، واعرف نوعها وأسبابها وإزاي تتصرف صح.",
+    "chip_1": "5 حالات",
+    "chip_2": "إسعاف أولي",
+    "chip_3": "عربي / English",
+    "photo_title": "صورة الإصابة",
+    "camera_label": "📷 أو صوّر بالكاميرا",
+    "steps_title": "إزاي بيشتغل؟",
+    "step_1": ("ارفع أو صوّر", "صورة واضحة وقريبة للإصابة في إضاءة كويسة."),
+    "step_2": ("التحليل", "الموديل يتأكد إنها إصابة جلدية وبعدها يصنّفها."),
+    "step_3": ("اعرف وتصرّف", "الأسباب والإسعاف الأولي ومتى تروح للدكتور."),
+    "empty_hint": "النتيجة هتظهر هنا بعد التحليل",
+})
+TEXTS["en"].update({
+    "hero_title": "Bruise & Injury Scanner",
+    "hero_sub": "Take or upload a photo of the injury to learn its type, causes and what to do.",
+    "chip_1": "5 conditions",
+    "chip_2": "First aid",
+    "chip_3": "عربي / English",
+    "photo_title": "Injury photo",
+    "camera_label": "📷 Or take a photo",
+    "steps_title": "How it works",
+    "step_1": ("Upload or capture", "A clear close-up photo in good light."),
+    "step_2": ("Analysis", "The model checks it is a skin injury, then classifies it."),
+    "step_3": ("Learn and act", "Causes, first aid and when to see a doctor."),
+    "empty_hint": "Your result will appear here after analysis",
+})
