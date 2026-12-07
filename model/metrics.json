@@ -1,0 +1,58 @@
+{
+  "test_accuracy": 0.8758620619773865,
+  "tensorflow_version": "2.21.0",
+  "class_names": [
+    "abrasion",
+    "bruise",
+    "burn",
+    "cut",
+    "normal"
+  ],
+  "images_per_class": {
+    "abrasion": 164,
+    "bruise": 242,
+    "burn": 134,
+    "cut": 222,
+    "normal": 200
+  },
+  "split": {
+    "train": 673,
+    "val": 144,
+    "test": 145
+  },
+  "per_class": {
+    "abrasion": {
+      "precision": 0.7037037037037037,
+      "recall": 0.7916666666666666,
+      "f1": 0.7450980392156863,
+      "support": 24
+    },
+    "bruise": {
+      "precision": 0.9142857142857143,
+      "recall": 0.8648648648648649,
+      "f1": 0.8888888888888888,
+      "support": 37
+    },
+    "burn": {
+      "precision": 0.8947368421052632,
+      "recall": 0.85,
+      "f1": 0.8717948717948718,
+      "support": 20
+    },
+    "cut": {
+      "precision": 0.8571428571428571,
+      "recall": 0.8823529411764706,
+      "f1": 0.8695652173913043,
+      "support": 34
+    },
+    "normal": {
+      "precision": 1.0,
+      "recall": 0.9666666666666667,
+      "f1": 0.9830508474576272,
+      "support": 30
+    }
+  },
+  "ood_threshold": 479322.2241715498,
+  "ood_rejected_on_test": 0.0,
+  "dataset": "ibrahimfateen/wound-classification"
+}
